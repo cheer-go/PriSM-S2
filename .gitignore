@@ -1,0 +1,13 @@
+/build/
+/third_party/downloads/
+/third_party/src/
+/third_party/local/
+/third_party/s2/
+/experiment_results/
+*.csv
+*.zip
+*.log
+*.private
+*.rprivate
+*.qgeom
+__pycache__/
