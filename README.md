@@ -35,4 +35,6 @@ cmake --build build -j4
 - `tests/` 和 `scripts/`：回归测试、合成夹具、实验运行和分析脚本。
 - `third_party/volepsi/`：编译所需的最小 Paxos OKVS 头文件及原始 MIT 许可证。其他依赖见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-PriSM-S2 自有代码尚未声明许可证；公开可见不等于授予再分发或修改权限。第三方源码仍适用其各自的许可证。
+PriSM-S2 自有代码采用 [Apache License 2.0](LICENSE)（SPDX：`Apache-2.0`）。第三方源码仍适用其各自的许可证。
+
+**专利授权：** 按照 Apache License 2.0 第 3 条，每位贡献者授予全球性、非独占、免版税的专利许可，仅涵盖其有权许可、且由其贡献单独使用或与该贡献所提交到的作品结合时必然被侵犯的专利权利要求。若被许可方就本作品或其中的贡献提起第 3 条所述的专利侵权诉讼，根据本许可证授予该方的本作品专利许可自起诉之日起终止。完整条款以 [LICENSE](LICENSE) 原文为准。
